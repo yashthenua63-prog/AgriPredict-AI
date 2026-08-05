@@ -1,0 +1,32 @@
+AgriPredict AI Model Report
+===========================
+
+MAE : 52.2581787109375
+RMSE: 52.305118673540214
+R2  : 0.987874448299408
+
+Feature Importance
+------------------
+               Feature  Importance
+0                 crop    0.997265
+4             min_temp    0.002165
+3          arrival_qty    0.000378
+7             humidity    0.000180
+1                mandi    0.000012
+2                state    0.000000
+5             max_temp    0.000000
+6             rainfall    0.000000
+8                month    0.000000
+9               season    0.000000
+10      previous_price    0.000000
+11    price_7_days_avg    0.000000
+12   price_30_days_avg    0.000000
+13            festival    0.000000
+14       market_demand    0.000000
+15                 day    0.000000
+16                year    0.000000
+17        price_change    0.000000
+18     7_day_price_avg    0.000000
+19    30_day_price_avg    0.000000
+20         price_trend    0.000000
+21  demand_price_ratio    0.000000
